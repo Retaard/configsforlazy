@@ -1,0 +1,2 @@
+# configsforlazy
+Send your configs
